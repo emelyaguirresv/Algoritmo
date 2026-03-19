@@ -1,0 +1,10 @@
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\bin\Debug\Algoritmo.exe.config
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\bin\Debug\Algoritmo.exe
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\bin\Debug\Algoritmo.pdb
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.csproj.AssemblyReference.cache
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.FrmNum.resources
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.Properties.Resources.resources
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.csproj.GenerateResource.cache
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.csproj.CoreCompileInputs.cache
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.exe
+C:\Users\emely\OneDrive\Documentos\Practica 3\BdPelicula\Algoritmo\Algoritmo\obj\Debug\Algoritmo.pdb
